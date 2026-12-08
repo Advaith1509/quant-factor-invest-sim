@@ -1,4 +1,4 @@
-# 📈 ***QuantSim - A Quantitative Factor Investing Simulator***
+# ***QuantSim - A Quantitative Factor Investing Simulator***
 
 [![Python Version](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Pandas](https://img.shields.io/badge/Data-Pandas-%23150458?logo=pandas)](https://pandas.pydata.org/)
@@ -16,7 +16,7 @@ A comprehensive simulator for multi-factor stock investing that leverages fundam
 
 ---
 
-## 🚀 ***Overview***
+## ***Overview***
 
 This project implements a **Quantitative Factor Investing** framework using multiple factor models (Value, Momentum, Quality, Volume, Volatility) and Natural Language Processing (NLP)-based sentiment signals (when live data values are integrated into it). It enables:
 - Clean data ingestion from raw financial datasets
@@ -32,7 +32,7 @@ This project implements a **Quantitative Factor Investing** framework using mult
 
 ---
 
-## 🧩 ***Features***
+## ***Features***
 
 - ***Data Loader***:
   - Load & clean price, fundamental, price-split-adjusted and security datasets
@@ -58,7 +58,7 @@ This project implements a **Quantitative Factor Investing** framework using mult
 
 ---
 
-## 📊 ***Results: Portfolio vs S&P 500***
+## ***Results: Portfolio vs S&P 500***
 
 ### Rule-Based Portfolio
 | Metric                  | Portfolio (Risk-Adjusted) | S&P 500 Index |
@@ -78,14 +78,14 @@ This project implements a **Quantitative Factor Investing** framework using mult
 
 > Outperformance is driven by factor-based filtering, ML-enhanced ranking, **sentiment-aware signal integration**, and dynamic weighting in both portfolios when compared to the S&P 500 index over that period.
 
-> ⚠️ *Note*: Returns above are pre-costs. After accounting for transaction costs, slippage, and portfolio turnover (~7% annually), estimated **net annualized returns** are:
+> *Note*: Returns above are pre-costs. After accounting for transaction costs, slippage, and portfolio turnover (~7% annually), estimated **net annualized returns** are:
 > - Rule-Based Portfolio: **~12.2%**
 > - ML-Based Portfolio: **~21.9%**
 > Both portfolios still outperform the S&P 500 after adjusting for realistic market frictions.
 
 ---
 
-## 📄 ***Detailed Report***
+## ***Detailed Report***
 
 For a complete walkthrough of:
 - Data pipeline and methodology
@@ -99,7 +99,7 @@ Please refer to the attached [`project_report.pdf`](project_report.pdf)
 
 ---
 
-## 🛠️ ***Tech Stack***
+## ***Tech Stack***
 - Python 3.10+
 - Pandas, NumPy, Scikit-learn (data preprocessing, ML model)
 - Random Forest Regressor (ML model) 
@@ -111,7 +111,7 @@ Please refer to the attached [`project_report.pdf`](project_report.pdf)
 
 ---
 
-## 🗂️ ***Data Access***
+## ***Data Access***
 
 Due to the large size of the dataset and intermediate outputs, all relevant files have been uploaded to Google Drive.
 
