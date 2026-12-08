@@ -3,8 +3,6 @@
 [![Python Version](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Pandas](https://img.shields.io/badge/Data-Pandas-%23150458?logo=pandas)](https://pandas.pydata.org/)
 [![NumPy](https://img.shields.io/badge/Data-NumPy-%23013243?logo=numpy)](https://numpy.org/)
-[![Matplotlib](https://img.shields.io/badge/Plotting-Matplotlib-%230073b3?logo=matplotlib&logoColor=white)](https://matplotlib.org/)
-[![Seaborn](https://img.shields.io/badge/Stats%20Viz-Seaborn-%2300a7b5)](https://seaborn.pydata.org/)
 [![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-%23336791?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![SQLAlchemy](https://img.shields.io/badge/ORM-SQLAlchemy-%23d71a1a)](https://www.sqlalchemy.org/)
 [![FinBERT](https://img.shields.io/badge/NLP-FinBERT-%23FF9900?logo=huggingface&logoColor=white)](https://huggingface.co/ProsusAI/finbert)
